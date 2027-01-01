@@ -1,0 +1,1 @@
+dotnet watch run --project Clove.Website --no-hot-reload

@@ -1,0 +1,24 @@
+[32malgernon[0m/stable 1.17.9 aarch64
+  Small self-contained web server with Lua, Markdown, QUIC, Redis and PostgreSQL support
+
+[32mosm2pgsql[0m/stable 2.3.0 aarch64
+  osm2pgsql imports OpenStreetMap (OSM) data into a PostgreSQL/PostGIS database
+
+[32mpgroonga[0m/stable 4.0.6 aarch64
+  A PostgreSQL extension to use Groonga as index
+
+[32mphp-apache-pgsql[0m/stable 8.5.1 aarch64
+  PostgreSQL modules for PHP/Apache
+
+[32mphp-pgsql[0m/stable 8.5.1 aarch64
+  PostgreSQL modules for PHP
+
+[32mpostgis[0m/stable 3.6.4 aarch64
+  Spatial database extender for PostgreSQL object-relational database
+
+[32mpostgresql[0m/stable 18.2 aarch64
+  Object-relational SQL database
+
+[32mpostgresql-static[0m/stable 18.2 aarch64
+  Static libraries for postgresql
+

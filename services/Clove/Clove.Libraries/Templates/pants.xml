@@ -1,0 +1,13 @@
+<Clove xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.Clove.com/Clove.xsd" version="4">
+    <External>null</External>
+    <External>nil</External>
+    <Item class="Pants" referent="RBX0">
+        <Properties>
+            <Content name="PantsTemplate">
+                <url>http://www.Clove.com/asset/?id={assetId}</url>
+            </Content>
+            <string name="Name">Pants</string>
+            <bool name="archivable">true</bool>
+        </Properties>
+    </Item>
+</Clove>

@@ -1,0 +1,30 @@
+{
+    "serverRuntimeConfig": {
+        "backend": {
+            "csrfKey": "tMbX6RffWys7xZF3rZ0rh0QZcxAHpqiaGFDJVOC0sniRHPz7Um2v1pGpqIoNWtJ8zXuS8QzTa0GetMrw56RIiw=="
+        }
+    },
+    "publicRuntimeConfig": {
+        "backend": {
+            "proxyEnabled": true,
+            "flags": {
+                "myAccountPage2016Enabled": true,
+                "catalogGenreFilterSupported": false,
+                "catalogPageLimit": 28,
+                "catalogSaleCountVisibleFromDetailsEndpoint": false,
+                "catalogDetailsPageResellerLimit": 10,
+                "avatarPageInventoryLimit": 10,
+                "friendsPageLimit": 25,
+                "settingsPageThemeSelectorEnabled": true,
+                "tradeWindowInventoryCollectibleLimit": 10,
+                "moneyPagePromotionTabVisible": false,
+                "gameGenreFilterMethod": "keyword",
+                "gameGenreFilterSupported": true,
+                "avatarPageOutfitCreatedAtAvailable": false,
+                "catalogDetailsPageOwnersTabEnabled": false
+            },
+            "baseUrl": "https://www.Clove.com",
+            "apiFormat": "http://localhost:5000/apisite/{0}{1}"
+        }
+    }
+}

@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <NoWarn>8618</NoWarn>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Dapper" Version="2.0.123" />
+      <PackageReference Include="Dapper.Contrib" Version="2.0.78" />
+      <PackageReference Include="Dapper.SqlBuilder" Version="2.0.78" />
+      <PackageReference Include="FFMpegCore" Version="4.6.0" />
+      <PackageReference Include="Npgsql" Version="6.0.1" />
+      <PackageReference Include="RedLock.net" Version="2.3.1" />
+      <PackageReference Include="SixLabors.ImageSharp" Version="2.1.3" />
+      <PackageReference Include="StackExchange.Redis" Version="2.6.48" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Clove.Cache\Clove.Cache.csproj" />
+      <ProjectReference Include="..\Clove.Configuration\Clove.Configuration.csproj" />
+      <ProjectReference Include="..\Clove.Dto\Clove.Dto.csproj" />
+      <ProjectReference Include="..\Clove.Libraries\Clove.Libraries.csproj" />
+      <ProjectReference Include="..\Clove.Logging\Clove.Logging.csproj" />
+      <ProjectReference Include="..\Clove.Metrics\Clove.Metrics.csproj" />
+      <ProjectReference Include="..\Clove.Models\Clove.Models.csproj" />
+      <ProjectReference Include="..\Clove.Rendering\Clove.Rendering.csproj" />
+      <ProjectReference Include="..\Clove.Exceptions\Clove.Exceptions.csproj" />
+    </ItemGroup>
+
+</Project>
